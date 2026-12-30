@@ -1,0 +1,59 @@
+{
+  "dt": 0.05,
+  "animal": {
+    "mass_kg": 420.0,
+    "gait_frequency_hz": 1.45,
+    "stride_force_n": 95.0,
+    "activity": 0.85,
+    "speed_m_s": 0.9
+  },
+  "oscillator": {
+    "mass_kg": 1.8,
+    "damping_ns_m": 18.0,
+    "stiffness_n_m": 950.0
+  },
+  "piezo": {
+    "efficiency": 0.12,
+    "power_scale_w2": 18.0,
+    "load_ohm": 100000.0
+  },
+  "tribo": {
+    "charge_per_cycle_c": 8e-07,
+    "voltage_v": 18.0,
+    "load_ohm": 1000000.0,
+    "efficiency": 0.08
+  },
+  "kinetic": {
+    "efficiency": 0.18,
+    "max_power_w": 0.8
+  },
+  "solar": {
+    "rated_power_w": 80.0,
+    "system_efficiency": 0.82,
+    "temperature_coefficient_per_c": -0.004,
+    "panel_tilt_deg": 20.0,
+    "cloud_cover": 0.18,
+    "ambient_temp_c": 29.0
+  },
+  "battery": {
+    "capacity_wh": 120.0,
+    "initial_soc": 0.55,
+    "min_soc": 0.1,
+    "max_soc": 0.98,
+    "charge_efficiency": 0.92,
+    "discharge_efficiency": 0.9,
+    "max_charge_w": 35.0,
+    "max_discharge_w": 25.0
+  },
+  "load": {
+    "base_power_w": 2.5,
+    "critical_power_w": 1.2
+  },
+  "environment": {
+    "latitude_deg": 15.4,
+    "day_of_year": 172,
+    "start_hour": 9.0,
+    "irradiance_peak_w_m2": 850.0,
+    "cloud_cover": 0.18
+  }
+}
